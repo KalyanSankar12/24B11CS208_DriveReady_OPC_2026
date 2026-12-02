@@ -1,0 +1,3 @@
+customer_name,mobile_model,qty,storage,delivery_type,delivery_date,unit_price,discount,delivery_fee,total,notes
+Rahul,iPhone 15,1,128GB,home_delivery,10 December 2026,55000,0.0,0.0,55000.0,
+Kalyan,iPhone 15,1,128GB,home_delivery,10 December 2026,55000,0.0,0.0,55000.0,

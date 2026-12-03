@@ -1,0 +1,48 @@
+2026-12-03 14:25:35,348 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:35,374 supervisor -> sales (Customer asking about store opening hours)
+2026-12-03 14:25:35,965 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:36,216 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:36,784 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-03 14:25:36,786 sales: order=None
+2026-12-03 14:25:36,787 supervisor -> FINISH (customer question answered)
+2026-12-03 14:25:43,612 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:43,614 supervisor -> sales (Customer is asking about product price)
+2026-12-03 14:25:44,158 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:44,776 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:45,133 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-03 14:25:45,134 sales: order=None
+2026-12-03 14:25:45,135 supervisor -> FINISH (customer question answered)
+2026-12-03 14:25:53,303 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:53,304 supervisor -> sales (Customer wants to place an order)
+2026-12-03 14:25:54,327 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:55,112 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:55,830 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:25:55,836 sales: order={'customer_name': 'Ravi', 'mobile_model': 'iphone 15', 'storage': '128GB', 'qty': 1, 'delivery_type': 'store_pickup', 'requested_date': '24 December', 'notes': '', 'unit_price': 55000, 'total': 55000}
+2026-12-03 14:25:55,838 supervisor -> operations (complete order ready)
+2026-12-03 14:25:58,814 owner_approval: approved=True
+2026-12-03 14:25:58,816 operations: saved order total Rs 55000
+2026-12-03 14:25:58,817 supervisor -> FINISH (order handled)
+2026-12-03 14:26:07,501 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:26:07,504 supervisor -> sales (Customer wants to place an order)
+2026-12-03 14:26:08,498 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:26:09,086 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:26:09,759 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:26:09,762 sales: order={'customer_name': 'Priya', 'mobile_model': 'redmi note 13', 'storage': '256GB', 'qty': 2, 'delivery_type': 'store_pickup', 'requested_date': '25 December', 'notes': '', 'unit_price': 18000, 'total': 36000}
+2026-12-03 14:26:09,764 supervisor -> operations (complete order ready)
+2026-12-03 14:26:12,074 owner_approval: approved=False
+2026-12-03 14:26:12,076 decline: owner said no
+2026-12-03 14:26:12,078 supervisor -> FINISH (order handled)
+2026-12-03 14:28:45,659 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:28:45,663 supervisor -> marketing (Owner requests a promotional post)
+2026-12-03 14:28:46,142 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:28:46,143 marketing: draft post written
+2026-12-03 14:28:46,144 supervisor -> FINISH (post drafted)
+2026-12-03 14:35:29,789 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:35:29,814 supervisor -> sales (Customer wants to place an order)
+2026-12-03 14:35:30,417 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:35:31,221 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 14:35:31,224 sales: order={'customer_name': 'Arjun', 'mobile_model': 'samsung galaxy s24', 'storage': '256GB', 'qty': 1, 'delivery_type': 'store_pickup', 'requested_date': '26 December', 'notes': '', 'unit_price': 45000, 'total': 45000}
+2026-12-03 14:35:31,225 supervisor -> operations (complete order ready)
+2026-12-03 14:35:32,686 owner_approval: approved=True
+2026-12-03 14:35:32,689 operations: saved order total Rs 45000
+2026-12-03 14:35:32,691 supervisor -> FINISH (order handled)
